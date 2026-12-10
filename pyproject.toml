@@ -1,0 +1,9 @@
+[project]
+name = "shared-utils"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = []   # list anything your files import (requests, pydantic, etc.)
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
